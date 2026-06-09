@@ -1,0 +1,42 @@
+# ───────────────────────────────────────────────────────────────
+# Renta 2025 — keep sensitive personal & financial data out of git
+# ───────────────────────────────────────────────────────────────
+
+# OS / editor cruft
+.DS_Store
+**/.DS_Store
+*.swp
+*~
+.idea/
+.vscode/
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+*.egg-info/
+
+# ── Tax & identity documents (PDFs) ──────────────────────────────
+# AEAT returns/drafts (see declarations/), data-incorporated reports,
+# and any other PDF — kept local, never committed.
+*.pdf
+declarations/
+
+# ── Raw source data ──────────────────────────────────────────────
+# Economic-activity records: income/expense CSVs, invoices, expense &
+# tax documents (e.g. Xolo exports, or any other provider/source).
+activity-records/
+
+# Bank & savings account statements (any bank).
+bank-statements/
+
+# ── Computed personal figures & inputs ───────────────────────────
+# Personal data, income/expenses fed into the calculator — but keep the
+# README that documents the expected input schema.
+calc/inputs/*
+!calc/inputs/README.md
+
+# ── Claude local state ───────────────────────────────────────────
+# Per-project memory may contain personal key facts
+.claude/projects/
